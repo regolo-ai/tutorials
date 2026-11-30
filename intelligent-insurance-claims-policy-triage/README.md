@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://regolo.ai/wp-content/uploads/2026/06/Regolo_logo_positive.png" alt="Regolo.ai Logo" width="280" />
+<img src="https://github.com/regolo-ai/tutorials/raw/main/static-assets/regolo-logo-light-background.svg" alt="Regolo.ai Logo" width="280" />
 
 # Intelligent Insurance Claims & Policy Triage
 

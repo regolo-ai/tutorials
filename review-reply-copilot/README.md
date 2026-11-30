@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github.com/regolo-ai/tutorials/raw/main/static-assets/regolo-logo-light-background.svg" alt="Regolo Logo" width="280" />
+</div>
+
 # Review Reply Copilot
 
 A small, local web app for agencies and in-house teams that answer customer reviews for e-commerce and SaaS brands. It shows a pattern we think works well in production: **decide with Clef-Flash, write with an LLM, check with Clef-Flash, and let a person approve.**

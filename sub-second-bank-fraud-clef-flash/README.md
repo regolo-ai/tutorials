@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github.com/regolo-ai/tutorials/raw/main/static-assets/regolo-logo-light-background.svg" alt="Regolo Logo" width="280" />
+</div>
+
 # fraudclef: payment fraud scoring with a decision model
 
 fraudclef checks a payment against the customer's own history and returns one of four decisions: **approve**, **step-up** (ask the customer to confirm), **hold** (stop it until someone checks) or **block**. A payment settled by the rules takes under a millisecond. One that needs the model took a median of about 150 to 700 ms on the shared Regolo API, depending on how much the model reads and how busy the API is.

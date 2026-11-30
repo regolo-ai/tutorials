@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://regolo.ai/wp-content/uploads/2026/06/Regolo_logo_positive.png" alt="Regolo Labs" width="320" style="margin-bottom: 10px;" />
+  <img src="https://github.com/regolo-ai/tutorials/raw/main/static-assets/regolo-logo-light-background.svg" alt="Regolo Labs" width="320" style="margin-bottom: 10px;" />
 
   # Enterprise AI Code Review & Security Audit | 80% Lower Cost, Private RAG, DevOps Ready
   ### *Automated DevSecOps with CrewAI, Regolo AI (Zero Data Retention) and ChromaDB (RAG)*

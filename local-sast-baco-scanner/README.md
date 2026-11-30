@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github.com/regolo-ai/tutorials/raw/main/static-assets/regolo-logo-light-background.svg" alt="Regolo Logo" width="280" />
+</div>
+
 # BACO Scanner TUI — Regolo.ai Edition
 
 ![BACO](https://img.shields.io/badge/BACO-v1.1.0-blue?logo=rust)

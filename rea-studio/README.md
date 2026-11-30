@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://regolo.ai/wp-content/uploads/2026/06/Regolo_logo_positive.png" alt="Regolo Logo" width="280" />
+<img src="https://github.com/regolo-ai/tutorials/raw/main/static-assets/regolo-logo-light-background.svg" alt="Regolo Logo" width="280" />
 
 # Regolo REA Studio: Reverse-Engineering IPC & Binary Evidence Inspector, Measured on Regolo
 
