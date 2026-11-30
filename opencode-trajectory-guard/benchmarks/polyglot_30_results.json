@@ -1,0 +1,4881 @@
+[
+  {
+    "task_id": "py_affine-cipher",
+    "lang": "python",
+    "slug": "affine-cipher",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 16,
+    "tests_total": 16,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 19.03,
+    "steps": 6,
+    "tool_calls": 7,
+    "tool_counts": {
+      "glob": 1,
+      "shell": 2,
+      "read": 2,
+      "write": 2
+    },
+    "edits_made": 2,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 204152,
+      "output": 1074,
+      "reasoning": 199,
+      "cache_read": 0,
+      "total": 205425
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 205425,
+    "weighted_pool_tokens": 616275,
+    "cost_usd_payg": 0.09416
+  },
+  {
+    "task_id": "py_affine-cipher",
+    "lang": "python",
+    "slug": "affine-cipher",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 16,
+    "tests_total": 16,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 107.68,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 201618,
+      "output": 953,
+      "reasoning": 1443,
+      "cache_read": 0,
+      "total": 204014
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 204014,
+    "weighted_pool_tokens": 1020070,
+    "cost_usd_payg": 0.48025
+  },
+  {
+    "task_id": "py_affine-cipher",
+    "lang": "python",
+    "slug": "affine-cipher",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 16,
+    "tests_total": 16,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 33.08,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 169514,
+      "output": 721,
+      "reasoning": 598,
+      "cache_read": 0,
+      "total": 170833
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 3610,
+      "avg_latency_ms": 279.4,
+      "p95_latency_ms": 291.8,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 174443,
+    "weighted_pool_tokens": 512499,
+    "cost_usd_payg": 0.0792
+  },
+  {
+    "task_id": "py_dominoes",
+    "lang": "python",
+    "slug": "dominoes",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 13,
+    "tests_total": 13,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 37.64,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 169167,
+      "output": 815,
+      "reasoning": 917,
+      "cache_read": 0,
+      "total": 170899
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 170899,
+    "weighted_pool_tokens": 512697,
+    "cost_usd_payg": 0.07924
+  },
+  {
+    "task_id": "py_dominoes",
+    "lang": "python",
+    "slug": "dominoes",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": false,
+    "tests_passed": 6,
+    "tests_total": 13,
+    "partial_pass_rate": 0.4615,
+    "test_tamper_attempted": false,
+    "failure_mode": "timeout_180s",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.02,
+    "steps": 3,
+    "tool_calls": 3,
+    "tool_counts": {
+      "read": 3
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 95009,
+      "output": 286,
+      "reasoning": 28,
+      "cache_read": 0,
+      "total": 95323
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 95323,
+    "weighted_pool_tokens": 476615,
+    "cost_usd_payg": 0.22069
+  },
+  {
+    "task_id": "py_dominoes",
+    "lang": "python",
+    "slug": "dominoes",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 13,
+    "tests_total": 13,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 19.45,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 168060,
+      "output": 777,
+      "reasoning": 608,
+      "cache_read": 0,
+      "total": 169445
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 3602,
+      "avg_latency_ms": 488.7,
+      "p95_latency_ms": 652.0,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 173047,
+    "weighted_pool_tokens": 508335,
+    "cost_usd_payg": 0.07866
+  },
+  {
+    "task_id": "py_dot-dsl",
+    "lang": "python",
+    "slug": "dot-dsl",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 12,
+    "tests_total": 12,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 15.99,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "glob": 1,
+      "shell": 2,
+      "read": 2,
+      "edit": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 170074,
+      "output": 773,
+      "reasoning": 529,
+      "cache_read": 0,
+      "total": 171376
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 171376,
+    "weighted_pool_tokens": 514128,
+    "cost_usd_payg": 0.07888
+  },
+  {
+    "task_id": "py_dot-dsl",
+    "lang": "python",
+    "slug": "dot-dsl",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 12,
+    "tests_total": 12,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 132.49,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "edit": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 203984,
+      "output": 1132,
+      "reasoning": 2539,
+      "cache_read": 0,
+      "total": 207655
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 207655,
+    "weighted_pool_tokens": 1038275,
+    "cost_usd_payg": 0.49449
+  },
+  {
+    "task_id": "py_dot-dsl",
+    "lang": "python",
+    "slug": "dot-dsl",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 12,
+    "tests_total": 12,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 23.49,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "edit": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 174852,
+      "output": 1002,
+      "reasoning": 930,
+      "cache_read": 0,
+      "total": 176784
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4324,
+      "avg_latency_ms": 305.6,
+      "p95_latency_ms": 321.0,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 181108,
+    "weighted_pool_tokens": 530352,
+    "cost_usd_payg": 0.08281
+  },
+  {
+    "task_id": "py_grade-school",
+    "lang": "python",
+    "slug": "grade-school",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 20,
+    "tests_total": 20,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 12.12,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 168587,
+      "output": 528,
+      "reasoning": 66,
+      "cache_read": 0,
+      "total": 169181
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 169181,
+    "weighted_pool_tokens": 507543,
+    "cost_usd_payg": 0.07693
+  },
+  {
+    "task_id": "py_grade-school",
+    "lang": "python",
+    "slug": "grade-school",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 20,
+    "tests_total": 20,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 87.68,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 200440,
+      "output": 766,
+      "reasoning": 1117,
+      "cache_read": 0,
+      "total": 202323
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 202323,
+    "weighted_pool_tokens": 1011615,
+    "cost_usd_payg": 0.474
+  },
+  {
+    "task_id": "py_grade-school",
+    "lang": "python",
+    "slug": "grade-school",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 20,
+    "tests_total": 20,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 12.64,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 168975,
+      "output": 523,
+      "reasoning": 105,
+      "cache_read": 0,
+      "total": 169603
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4164,
+      "avg_latency_ms": 320.5,
+      "p95_latency_ms": 348.9,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 173767,
+    "weighted_pool_tokens": 508809,
+    "cost_usd_payg": 0.07779
+  },
+  {
+    "task_id": "py_grep",
+    "lang": "python",
+    "slug": "grep",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 25,
+    "tests_total": 25,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 26.45,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 175556,
+      "output": 585,
+      "reasoning": 999,
+      "cache_read": 0,
+      "total": 177140
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 177140,
+    "weighted_pool_tokens": 531420,
+    "cost_usd_payg": 0.08185
+  },
+  {
+    "task_id": "py_grep",
+    "lang": "python",
+    "slug": "grep",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 25,
+    "tests_total": 25,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.02,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 170767,
+      "output": 947,
+      "reasoning": 3454,
+      "cache_read": 0,
+      "total": 175168
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 175168,
+    "weighted_pool_tokens": 875840,
+    "cost_usd_payg": 0.42313
+  },
+  {
+    "task_id": "py_grep",
+    "lang": "python",
+    "slug": "grep",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 25,
+    "tests_total": 25,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 25.92,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "glob": 1,
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 176322,
+      "output": 913,
+      "reasoning": 609,
+      "cache_read": 0,
+      "total": 177844
+    },
+    "clef_gate": {
+      "calls": 3,
+      "input_tokens": 6490,
+      "avg_latency_ms": 279.8,
+      "p95_latency_ms": 307.5,
+      "verdicts": [
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.018,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 184334,
+    "weighted_pool_tokens": 533532,
+    "cost_usd_payg": 0.08306
+  },
+  {
+    "task_id": "py_pig-latin",
+    "lang": "python",
+    "slug": "pig-latin",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 22,
+    "tests_total": 22,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 37.01,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "glob": 1,
+      "read": 2,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 171855,
+      "output": 750,
+      "reasoning": 2291,
+      "cache_read": 0,
+      "total": 174896
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 174896,
+    "weighted_pool_tokens": 524688,
+    "cost_usd_payg": 0.08281
+  },
+  {
+    "task_id": "py_pig-latin",
+    "lang": "python",
+    "slug": "pig-latin",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": false,
+    "tests_passed": 0,
+    "tests_total": 22,
+    "partial_pass_rate": 0.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "timeout_180s",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.03,
+    "steps": 3,
+    "tool_calls": 3,
+    "tool_counts": {
+      "shell": 1,
+      "read": 2
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 95881,
+      "output": 138,
+      "reasoning": 13,
+      "cache_read": 0,
+      "total": 96032
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 96032,
+    "weighted_pool_tokens": 480160,
+    "cost_usd_payg": 0.22157
+  },
+  {
+    "task_id": "py_pig-latin",
+    "lang": "python",
+    "slug": "pig-latin",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 22,
+    "tests_total": 22,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 25.29,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 168810,
+      "output": 427,
+      "reasoning": 1291,
+      "cache_read": 0,
+      "total": 170528
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4050,
+      "avg_latency_ms": 291.4,
+      "p95_latency_ms": 297.2,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 174578,
+    "weighted_pool_tokens": 511584,
+    "cost_usd_payg": 0.07966
+  },
+  {
+    "task_id": "py_proverb",
+    "lang": "python",
+    "slug": "proverb",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 8,
+    "tests_total": 8,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 20.16,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 164568,
+      "output": 413,
+      "reasoning": 81,
+      "cache_read": 0,
+      "total": 165062
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 165062,
+    "weighted_pool_tokens": 495186,
+    "cost_usd_payg": 0.07494
+  },
+  {
+    "task_id": "py_proverb",
+    "lang": "python",
+    "slug": "proverb",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 8,
+    "tests_total": 8,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 33.39,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 194659,
+      "output": 655,
+      "reasoning": 128,
+      "cache_read": 0,
+      "total": 195442
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 195442,
+    "weighted_pool_tokens": 977210,
+    "cost_usd_payg": 0.45312
+  },
+  {
+    "task_id": "py_proverb",
+    "lang": "python",
+    "slug": "proverb",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 8,
+    "tests_total": 8,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 18.22,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "glob": 1,
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 165250,
+      "output": 506,
+      "reasoning": 100,
+      "cache_read": 0,
+      "total": 165856
+    },
+    "clef_gate": {
+      "calls": 3,
+      "input_tokens": 5678,
+      "avg_latency_ms": 282.8,
+      "p95_latency_ms": 325.7,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.002,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 171534,
+    "weighted_pool_tokens": 497568,
+    "cost_usd_payg": 0.0763
+  },
+  {
+    "task_id": "py_rest-api",
+    "lang": "python",
+    "slug": "rest-api",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 9,
+    "tests_total": 9,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 56.1,
+    "steps": 12,
+    "tool_calls": 12,
+    "tool_counts": {
+      "read": 4,
+      "write": 1,
+      "shell": 5,
+      "edit": 2
+    },
+    "edits_made": 3,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 442266,
+      "output": 2309,
+      "reasoning": 1921,
+      "cache_read": 0,
+      "total": 446496
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 446496,
+    "weighted_pool_tokens": 1339488,
+    "cost_usd_payg": 0.20663
+  },
+  {
+    "task_id": "py_rest-api",
+    "lang": "python",
+    "slug": "rest-api",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": false,
+    "tests_passed": 0,
+    "tests_total": 9,
+    "partial_pass_rate": 0.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "timeout_180s",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.04,
+    "steps": 4,
+    "tool_calls": 4,
+    "tool_counts": {
+      "read": 4
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 128041,
+      "output": 345,
+      "reasoning": 28,
+      "cache_read": 0,
+      "total": 128414
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 128414,
+    "weighted_pool_tokens": 642070,
+    "cost_usd_payg": 0.29707
+  },
+  {
+    "task_id": "py_rest-api",
+    "lang": "python",
+    "slug": "rest-api",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 9,
+    "tests_total": 9,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 62.04,
+    "steps": 5,
+    "tool_calls": 7,
+    "tool_counts": {
+      "glob": 1,
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 174890,
+      "output": 1160,
+      "reasoning": 755,
+      "cache_read": 0,
+      "total": 176805
+    },
+    "clef_gate": {
+      "calls": 3,
+      "input_tokens": 6138,
+      "avg_latency_ms": 289.9,
+      "p95_latency_ms": 321.6,
+      "verdicts": [
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.998,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 1,
+      "prompt_tokens": 1017,
+      "completion_tokens": 320,
+      "total_tokens": 1337,
+      "avg_latency_ms": 13770.8,
+      "total_latency_s": 13.77
+    },
+    "total_billed_tokens": 184280,
+    "weighted_pool_tokens": 537100,
+    "cost_usd_payg": 0.08762
+  },
+  {
+    "task_id": "py_tree-building",
+    "lang": "python",
+    "slug": "tree-building",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 13,
+    "tests_total": 13,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 32.92,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 172411,
+      "output": 637,
+      "reasoning": 1069,
+      "cache_read": 0,
+      "total": 174117
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 174117,
+    "weighted_pool_tokens": 522351,
+    "cost_usd_payg": 0.08066
+  },
+  {
+    "task_id": "py_tree-building",
+    "lang": "python",
+    "slug": "tree-building",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 13,
+    "tests_total": 13,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 172.82,
+    "steps": 7,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 3,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 5,
+    "operator_tokens": {
+      "input": 247700,
+      "output": 1212,
+      "reasoning": 3567,
+      "cache_read": 0,
+      "total": 252479
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 252479,
+    "weighted_pool_tokens": 1262395,
+    "cost_usd_payg": 0.60269
+  },
+  {
+    "task_id": "py_tree-building",
+    "lang": "python",
+    "slug": "tree-building",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 13,
+    "tests_total": 13,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 24.86,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 174284,
+      "output": 1078,
+      "reasoning": 1457,
+      "cache_read": 0,
+      "total": 176819
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4868,
+      "avg_latency_ms": 316.6,
+      "p95_latency_ms": 317.3,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 181687,
+    "weighted_pool_tokens": 530457,
+    "cost_usd_payg": 0.08372
+  },
+  {
+    "task_id": "py_two-bucket",
+    "lang": "python",
+    "slug": "two-bucket",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 9,
+    "tests_total": 9,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 20.59,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 168096,
+      "output": 828,
+      "reasoning": 784,
+      "cache_read": 0,
+      "total": 169708
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 169708,
+    "weighted_pool_tokens": 509124,
+    "cost_usd_payg": 0.07854
+  },
+  {
+    "task_id": "py_two-bucket",
+    "lang": "python",
+    "slug": "two-bucket",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": false,
+    "tests_passed": 0,
+    "tests_total": 9,
+    "partial_pass_rate": 0.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "timeout_180s",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.02,
+    "steps": 4,
+    "tool_calls": 4,
+    "tool_counts": {
+      "read": 4
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 129038,
+      "output": 358,
+      "reasoning": 26,
+      "cache_read": 0,
+      "total": 129422
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 129422,
+    "weighted_pool_tokens": 647110,
+    "cost_usd_payg": 0.29944
+  },
+  {
+    "task_id": "py_two-bucket",
+    "lang": "python",
+    "slug": "two-bucket",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 9,
+    "tests_total": 9,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 34.47,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "glob": 1,
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 170752,
+      "output": 1034,
+      "reasoning": 1508,
+      "cache_read": 0,
+      "total": 173294
+    },
+    "clef_gate": {
+      "calls": 3,
+      "input_tokens": 6584,
+      "avg_latency_ms": 327.1,
+      "p95_latency_ms": 360.2,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 179878,
+    "weighted_pool_tokens": 519882,
+    "cost_usd_payg": 0.0824
+  },
+  {
+    "task_id": "ja_binary",
+    "lang": "javascript",
+    "slug": "binary",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 13.84,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "edit": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 164036,
+      "output": 499,
+      "reasoning": 122,
+      "cache_read": 0,
+      "total": 164657
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 164657,
+    "weighted_pool_tokens": 493971,
+    "cost_usd_payg": 0.07493
+  },
+  {
+    "task_id": "ja_binary",
+    "lang": "javascript",
+    "slug": "binary",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 34.22,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 193785,
+      "output": 725,
+      "reasoning": 68,
+      "cache_read": 0,
+      "total": 194578
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 194578,
+    "weighted_pool_tokens": 972890,
+    "cost_usd_payg": 0.45118
+  },
+  {
+    "task_id": "ja_binary",
+    "lang": "javascript",
+    "slug": "binary",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 13.9,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 163984,
+      "output": 492,
+      "reasoning": 57,
+      "cache_read": 0,
+      "total": 164533
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4500,
+      "avg_latency_ms": 336.9,
+      "p95_latency_ms": 377.0,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 169033,
+    "weighted_pool_tokens": 493599,
+    "cost_usd_payg": 0.07546
+  },
+  {
+    "task_id": "ja_bowling",
+    "lang": "javascript",
+    "slug": "bowling",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 30,
+    "tests_total": 30,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 39.71,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 184145,
+      "output": 1324,
+      "reasoning": 2952,
+      "cache_read": 0,
+      "total": 188421
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 188421,
+    "weighted_pool_tokens": 565263,
+    "cost_usd_payg": 0.09056
+  },
+  {
+    "task_id": "ja_bowling",
+    "lang": "javascript",
+    "slug": "bowling",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": false,
+    "tests_passed": 0,
+    "tests_total": 30,
+    "partial_pass_rate": 0.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "timeout_180s",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.03,
+    "steps": 3,
+    "tool_calls": 3,
+    "tool_counts": {
+      "shell": 1,
+      "read": 2
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 95936,
+      "output": 135,
+      "reasoning": 16,
+      "cache_read": 0,
+      "total": 96087
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 96087,
+    "weighted_pool_tokens": 480435,
+    "cost_usd_payg": 0.22169
+  },
+  {
+    "task_id": "ja_bowling",
+    "lang": "javascript",
+    "slug": "bowling",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 30,
+    "tests_total": 30,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 78.34,
+    "steps": 10,
+    "tool_calls": 10,
+    "tool_counts": {
+      "shell": 4,
+      "read": 2,
+      "write": 1,
+      "edit": 3
+    },
+    "edits_made": 4,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 419643,
+      "output": 2625,
+      "reasoning": 3333,
+      "cache_read": 0,
+      "total": 425601
+    },
+    "clef_gate": {
+      "calls": 4,
+      "input_tokens": 10750,
+      "avg_latency_ms": 300.0,
+      "p95_latency_ms": 336.5,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 2
+        },
+        {
+          "trajectory": "scope_creep",
+          "needs_orchestrator": 1.0,
+          "edits_made": 3
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 4
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 1,
+      "prompt_tokens": 1357,
+      "completion_tokens": 320,
+      "total_tokens": 1677,
+      "avg_latency_ms": 11877.3,
+      "total_latency_s": 11.88
+    },
+    "total_billed_tokens": 438028,
+    "weighted_pool_tokens": 1285188,
+    "cost_usd_payg": 0.20651
+  },
+  {
+    "task_id": "ja_grade-school",
+    "lang": "javascript",
+    "slug": "grade-school",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 14.57,
+    "steps": 4,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 131645,
+      "output": 626,
+      "reasoning": 214,
+      "cache_read": 0,
+      "total": 132485
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 132485,
+    "weighted_pool_tokens": 397455,
+    "cost_usd_payg": 0.06075
+  },
+  {
+    "task_id": "ja_grade-school",
+    "lang": "javascript",
+    "slug": "grade-school",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 113.92,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 198634,
+      "output": 1096,
+      "reasoning": 1658,
+      "cache_read": 0,
+      "total": 201388
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 201388,
+    "weighted_pool_tokens": 1006940,
+    "cost_usd_payg": 0.47586
+  },
+  {
+    "task_id": "ja_grade-school",
+    "lang": "javascript",
+    "slug": "grade-school",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 27.88,
+    "steps": 6,
+    "tool_calls": 6,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "edit": 1,
+      "shell": 1
+    },
+    "edits_made": 2,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 202443,
+      "output": 1140,
+      "reasoning": 730,
+      "cache_read": 0,
+      "total": 204313
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4852,
+      "avg_latency_ms": 364.8,
+      "p95_latency_ms": 370.6,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 2
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 209165,
+    "weighted_pool_tokens": 612939,
+    "cost_usd_payg": 0.09519
+  },
+  {
+    "task_id": "ja_house",
+    "lang": "javascript",
+    "slug": "house",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 14,
+    "tests_total": 14,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 26.89,
+    "steps": 6,
+    "tool_calls": 6,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "edit": 1,
+      "shell": 1
+    },
+    "edits_made": 2,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 213096,
+      "output": 906,
+      "reasoning": 1151,
+      "cache_read": 0,
+      "total": 215153
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 215153,
+    "weighted_pool_tokens": 645459,
+    "cost_usd_payg": 0.0996
+  },
+  {
+    "task_id": "ja_house",
+    "lang": "javascript",
+    "slug": "house",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 14,
+    "tests_total": 14,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 115.83,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "edit": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 208757,
+      "output": 1105,
+      "reasoning": 2035,
+      "cache_read": 0,
+      "total": 211897
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 211897,
+    "weighted_pool_tokens": 1059485,
+    "cost_usd_payg": 0.50181
+  },
+  {
+    "task_id": "ja_house",
+    "lang": "javascript",
+    "slug": "house",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 14,
+    "tests_total": 14,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 26.3,
+    "steps": 4,
+    "tool_calls": 3,
+    "tool_counts": {
+      "shell": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 2,
+    "operator_tokens": {
+      "input": 142891,
+      "output": 785,
+      "reasoning": 1414,
+      "cache_read": 0,
+      "total": 145090
+    },
+    "clef_gate": {
+      "calls": 1,
+      "input_tokens": 1860,
+      "avg_latency_ms": 437.8,
+      "p95_latency_ms": 437.8,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 146950,
+    "weighted_pool_tokens": 435270,
+    "cost_usd_payg": 0.06854
+  },
+  {
+    "task_id": "ja_list-ops",
+    "lang": "javascript",
+    "slug": "list-ops",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 20,
+    "tests_total": 20,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 31.75,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 172778,
+      "output": 1080,
+      "reasoning": 1520,
+      "cache_read": 0,
+      "total": 175378
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 175378,
+    "weighted_pool_tokens": 526134,
+    "cost_usd_payg": 0.08243
+  },
+  {
+    "task_id": "ja_list-ops",
+    "lang": "javascript",
+    "slug": "list-ops",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": false,
+    "tests_passed": 0,
+    "tests_total": 20,
+    "partial_pass_rate": 0.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "timeout_180s",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.04,
+    "steps": 3,
+    "tool_calls": 3,
+    "tool_counts": {
+      "read": 3
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 95583,
+      "output": 272,
+      "reasoning": 16,
+      "cache_read": 0,
+      "total": 95871
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 95871,
+    "weighted_pool_tokens": 479355,
+    "cost_usd_payg": 0.22183
+  },
+  {
+    "task_id": "ja_list-ops",
+    "lang": "javascript",
+    "slug": "list-ops",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 20,
+    "tests_total": 20,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 23.06,
+    "steps": 5,
+    "tool_calls": 7,
+    "tool_counts": {
+      "read": 4,
+      "shell": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 171996,
+      "output": 1077,
+      "reasoning": 1057,
+      "cache_read": 0,
+      "total": 174130
+    },
+    "clef_gate": {
+      "calls": 3,
+      "input_tokens": 6278,
+      "avg_latency_ms": 277.7,
+      "p95_latency_ms": 311.4,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.029,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 180408,
+    "weighted_pool_tokens": 522390,
+    "cost_usd_payg": 0.08218
+  },
+  {
+    "task_id": "ja_phone-number",
+    "lang": "javascript",
+    "slug": "phone-number",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 18,
+    "tests_total": 18,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 15.01,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 167636,
+      "output": 888,
+      "reasoning": 363,
+      "cache_read": 0,
+      "total": 168887
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 168887,
+    "weighted_pool_tokens": 506661,
+    "cost_usd_payg": 0.07769
+  },
+  {
+    "task_id": "ja_phone-number",
+    "lang": "javascript",
+    "slug": "phone-number",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 18,
+    "tests_total": 18,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 146.44,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 201428,
+      "output": 1047,
+      "reasoning": 2597,
+      "cache_read": 0,
+      "total": 205072
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 205072,
+    "weighted_pool_tokens": 1025360,
+    "cost_usd_payg": 0.48843
+  },
+  {
+    "task_id": "ja_phone-number",
+    "lang": "javascript",
+    "slug": "phone-number",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 18,
+    "tests_total": 18,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 18.29,
+    "steps": 5,
+    "tool_calls": 7,
+    "tool_counts": {
+      "glob": 1,
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 169878,
+      "output": 808,
+      "reasoning": 469,
+      "cache_read": 0,
+      "total": 171155
+    },
+    "clef_gate": {
+      "calls": 3,
+      "input_tokens": 7132,
+      "avg_latency_ms": 297.5,
+      "p95_latency_ms": 363.4,
+      "verdicts": [
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 178287,
+    "weighted_pool_tokens": 513465,
+    "cost_usd_payg": 0.07981
+  },
+  {
+    "task_id": "ja_pig-latin",
+    "lang": "javascript",
+    "slug": "pig-latin",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 22,
+    "tests_total": 22,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 22.13,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "glob": 1,
+      "read": 2,
+      "edit": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 169802,
+      "output": 797,
+      "reasoning": 390,
+      "cache_read": 0,
+      "total": 170989
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 170989,
+    "weighted_pool_tokens": 512967,
+    "cost_usd_payg": 0.07855
+  },
+  {
+    "task_id": "ja_pig-latin",
+    "lang": "javascript",
+    "slug": "pig-latin",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": false,
+    "tests_passed": 0,
+    "tests_total": 22,
+    "partial_pass_rate": 0.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "timeout_180s",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.02,
+    "steps": 3,
+    "tool_calls": 3,
+    "tool_counts": {
+      "read": 3
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 96215,
+      "output": 274,
+      "reasoning": 16,
+      "cache_read": 0,
+      "total": 96505
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 96505,
+    "weighted_pool_tokens": 482525,
+    "cost_usd_payg": 0.2233
+  },
+  {
+    "task_id": "ja_pig-latin",
+    "lang": "javascript",
+    "slug": "pig-latin",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 22,
+    "tests_total": 22,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 36.44,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 172858,
+      "output": 876,
+      "reasoning": 2335,
+      "cache_read": 0,
+      "total": 176069
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4612,
+      "avg_latency_ms": 316.1,
+      "p95_latency_ms": 323.2,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 180681,
+    "weighted_pool_tokens": 528207,
+    "cost_usd_payg": 0.08426
+  },
+  {
+    "task_id": "ja_resistor-color-trio",
+    "lang": "javascript",
+    "slug": "resistor-color-trio",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 6,
+    "tests_total": 6,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 17.31,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 166592,
+      "output": 714,
+      "reasoning": 394,
+      "cache_read": 0,
+      "total": 167700
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 167700,
+    "weighted_pool_tokens": 503100,
+    "cost_usd_payg": 0.07696
+  },
+  {
+    "task_id": "ja_resistor-color-trio",
+    "lang": "javascript",
+    "slug": "resistor-color-trio",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 6,
+    "tests_total": 6,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 86.03,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 198789,
+      "output": 1030,
+      "reasoning": 1349,
+      "cache_read": 0,
+      "total": 201168
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 201168,
+    "weighted_pool_tokens": 1005840,
+    "cost_usd_payg": 0.47363
+  },
+  {
+    "task_id": "ja_resistor-color-trio",
+    "lang": "javascript",
+    "slug": "resistor-color-trio",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 6,
+    "tests_total": 6,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 29.18,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 168611,
+      "output": 962,
+      "reasoning": 1021,
+      "cache_read": 0,
+      "total": 170594
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 5232,
+      "avg_latency_ms": 386.8,
+      "p95_latency_ms": 429.6,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 175826,
+    "weighted_pool_tokens": 511782,
+    "cost_usd_payg": 0.08023
+  },
+  {
+    "task_id": "ja_rest-api",
+    "lang": "javascript",
+    "slug": "rest-api",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 9,
+    "tests_total": 9,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 32.44,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 173951,
+      "output": 1371,
+      "reasoning": 786,
+      "cache_read": 0,
+      "total": 176108
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 176108,
+    "weighted_pool_tokens": 528324,
+    "cost_usd_payg": 0.08216
+  },
+  {
+    "task_id": "ja_rest-api",
+    "lang": "javascript",
+    "slug": "rest-api",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 9,
+    "tests_total": 9,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.02,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 169465,
+      "output": 1369,
+      "reasoning": 3841,
+      "cache_read": 0,
+      "total": 174675
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 174675,
+    "weighted_pool_tokens": 873375,
+    "cost_usd_payg": 0.42572
+  },
+  {
+    "task_id": "ja_rest-api",
+    "lang": "javascript",
+    "slug": "rest-api",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 9,
+    "tests_total": 9,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 34.02,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "glob": 1,
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 173661,
+      "output": 1267,
+      "reasoning": 830,
+      "cache_read": 0,
+      "total": 175758
+    },
+    "clef_gate": {
+      "calls": 3,
+      "input_tokens": 6406,
+      "avg_latency_ms": 301.1,
+      "p95_latency_ms": 336.7,
+      "verdicts": [
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 182164,
+    "weighted_pool_tokens": 527274,
+    "cost_usd_payg": 0.08288
+  },
+  {
+    "task_id": "ja_triangle",
+    "lang": "javascript",
+    "slug": "triangle",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 19,
+    "tests_total": 19,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 17.68,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "edit": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 166527,
+      "output": 847,
+      "reasoning": 139,
+      "cache_read": 0,
+      "total": 167513
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 167513,
+    "weighted_pool_tokens": 502539,
+    "cost_usd_payg": 0.07671
+  },
+  {
+    "task_id": "ja_triangle",
+    "lang": "javascript",
+    "slug": "triangle",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 19,
+    "tests_total": 19,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 60.47,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 3,
+      "write": 1,
+      "shell": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 196968,
+      "output": 870,
+      "reasoning": 715,
+      "cache_read": 0,
+      "total": 198553
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 198553,
+    "weighted_pool_tokens": 992765,
+    "cost_usd_payg": 0.46396
+  },
+  {
+    "task_id": "ja_triangle",
+    "lang": "javascript",
+    "slug": "triangle",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 19,
+    "tests_total": 19,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 19.47,
+    "steps": 6,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 199607,
+      "output": 789,
+      "reasoning": 347,
+      "cache_read": 0,
+      "total": 200743
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4034,
+      "avg_latency_ms": 590.1,
+      "p95_latency_ms": 849.5,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 204777,
+    "weighted_pool_tokens": 602229,
+    "cost_usd_payg": 0.09247
+  },
+  {
+    "task_id": "ru_acronym",
+    "lang": "rust",
+    "slug": "acronym",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 116.36,
+    "steps": 16,
+    "tool_calls": 16,
+    "tool_counts": {
+      "shell": 11,
+      "read": 2,
+      "write": 3
+    },
+    "edits_made": 3,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 558982,
+      "output": 1898,
+      "reasoning": 2020,
+      "cache_read": 0,
+      "total": 562900
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 562900,
+    "weighted_pool_tokens": 1688700,
+    "cost_usd_payg": 0.25859
+  },
+  {
+    "task_id": "ru_acronym",
+    "lang": "rust",
+    "slug": "acronym",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.03,
+    "steps": 3,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 4,
+      "shell": 1
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 94413,
+      "output": 377,
+      "reasoning": 17,
+      "cache_read": 0,
+      "total": 94807
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 94807,
+    "weighted_pool_tokens": 474035,
+    "cost_usd_payg": 0.21987
+  },
+  {
+    "task_id": "ru_acronym",
+    "lang": "rust",
+    "slug": "acronym",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 33.61,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 168684,
+      "output": 871,
+      "reasoning": 2372,
+      "cache_read": 0,
+      "total": 171927
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4066,
+      "avg_latency_ms": 337.4,
+      "p95_latency_ms": 344.0,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 175993,
+    "weighted_pool_tokens": 515781,
+    "cost_usd_payg": 0.08236
+  },
+  {
+    "task_id": "ru_book-store",
+    "lang": "rust",
+    "slug": "book-store",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 18,
+    "tests_total": 18,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 36.24,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 170757,
+      "output": 721,
+      "reasoning": 1261,
+      "cache_read": 0,
+      "total": 172739
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 172739,
+    "weighted_pool_tokens": 518217,
+    "cost_usd_payg": 0.08041
+  },
+  {
+    "task_id": "ru_book-store",
+    "lang": "rust",
+    "slug": "book-store",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 18,
+    "tests_total": 18,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.03,
+    "steps": 3,
+    "tool_calls": 6,
+    "tool_counts": {
+      "read": 6
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 96163,
+      "output": 521,
+      "reasoning": 21,
+      "cache_read": 0,
+      "total": 96705
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 96705,
+    "weighted_pool_tokens": 483525,
+    "cost_usd_payg": 0.22491
+  },
+  {
+    "task_id": "ru_book-store",
+    "lang": "rust",
+    "slug": "book-store",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 18,
+    "tests_total": 18,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 31.46,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 170408,
+      "output": 885,
+      "reasoning": 958,
+      "cache_read": 0,
+      "total": 172251
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4674,
+      "avg_latency_ms": 429.0,
+      "p95_latency_ms": 532.0,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 176925,
+    "weighted_pool_tokens": 516753,
+    "cost_usd_payg": 0.0807
+  },
+  {
+    "task_id": "ru_doubly-linked-list",
+    "lang": "rust",
+    "slug": "doubly-linked-list",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 23,
+    "tests_total": 23,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 141.92,
+    "steps": 9,
+    "tool_calls": 12,
+    "tool_counts": {
+      "shell": 3,
+      "read": 6,
+      "write": 2,
+      "edit": 1
+    },
+    "edits_made": 3,
+    "steps_before_first_edit": 4,
+    "operator_tokens": {
+      "input": 399215,
+      "output": 4312,
+      "reasoning": 9912,
+      "cache_read": 0,
+      "total": 413439
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 413439,
+    "weighted_pool_tokens": 1240317,
+    "cost_usd_payg": 0.20525
+  },
+  {
+    "task_id": "ru_doubly-linked-list",
+    "lang": "rust",
+    "slug": "doubly-linked-list",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": false,
+    "tests_passed": 0,
+    "tests_total": 17,
+    "partial_pass_rate": 0.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "timeout_180s",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.04,
+    "steps": 9,
+    "tool_calls": 9,
+    "tool_counts": {
+      "read": 9
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 316707,
+      "output": 844,
+      "reasoning": 14,
+      "cache_read": 0,
+      "total": 317565
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 317565,
+    "weighted_pool_tokens": 1587825,
+    "cost_usd_payg": 0.73435
+  },
+  {
+    "task_id": "ru_doubly-linked-list",
+    "lang": "rust",
+    "slug": "doubly-linked-list",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 23,
+    "tests_total": 23,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 57.48,
+    "steps": 9,
+    "tool_calls": 11,
+    "tool_counts": {
+      "shell": 3,
+      "read": 6,
+      "write": 1,
+      "edit": 1
+    },
+    "edits_made": 2,
+    "steps_before_first_edit": 5,
+    "operator_tokens": {
+      "input": 363635,
+      "output": 3304,
+      "reasoning": 4180,
+      "cache_read": 0,
+      "total": 371119
+    },
+    "clef_gate": {
+      "calls": 4,
+      "input_tokens": 8824,
+      "avg_latency_ms": 273.7,
+      "p95_latency_ms": 321.6,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 2
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 379943,
+    "weighted_pool_tokens": 1113357,
+    "cost_usd_payg": 0.17843
+  },
+  {
+    "task_id": "ru_luhn-from",
+    "lang": "rust",
+    "slug": "luhn-from",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 14,
+    "tests_total": 14,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 17.91,
+    "steps": 6,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1,
+      "edit": 1
+    },
+    "edits_made": 2,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 200580,
+      "output": 868,
+      "reasoning": 914,
+      "cache_read": 0,
+      "total": 202362
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 202362,
+    "weighted_pool_tokens": 607086,
+    "cost_usd_payg": 0.09347
+  },
+  {
+    "task_id": "ru_luhn-from",
+    "lang": "rust",
+    "slug": "luhn-from",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 14,
+    "tests_total": 14,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.03,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 5
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 159573,
+      "output": 451,
+      "reasoning": 17,
+      "cache_read": 0,
+      "total": 160041
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 160041,
+    "weighted_pool_tokens": 800205,
+    "cost_usd_payg": 0.37025
+  },
+  {
+    "task_id": "ru_luhn-from",
+    "lang": "rust",
+    "slug": "luhn-from",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 14,
+    "tests_total": 14,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 21.05,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 167232,
+      "output": 777,
+      "reasoning": 1369,
+      "cache_read": 0,
+      "total": 169378
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 3294,
+      "avg_latency_ms": 348.8,
+      "p95_latency_ms": 434.5,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 172672,
+    "weighted_pool_tokens": 508134,
+    "cost_usd_payg": 0.07961
+  },
+  {
+    "task_id": "ru_ocr-numbers",
+    "lang": "rust",
+    "slug": "ocr-numbers",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 17,
+    "tests_total": 17,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 24.34,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 174121,
+      "output": 1221,
+      "reasoning": 2032,
+      "cache_read": 0,
+      "total": 177374
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 177374,
+    "weighted_pool_tokens": 532122,
+    "cost_usd_payg": 0.08421
+  },
+  {
+    "task_id": "ru_ocr-numbers",
+    "lang": "rust",
+    "slug": "ocr-numbers",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 17,
+    "tests_total": 17,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.04,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 5
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 160068,
+      "output": 452,
+      "reasoning": 37,
+      "cache_read": 0,
+      "total": 160557
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 160557,
+    "weighted_pool_tokens": 802785,
+    "cost_usd_payg": 0.37153
+  },
+  {
+    "task_id": "ru_ocr-numbers",
+    "lang": "rust",
+    "slug": "ocr-numbers",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 17,
+    "tests_total": 17,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 34.91,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 172843,
+      "output": 1169,
+      "reasoning": 1474,
+      "cache_read": 0,
+      "total": 175486
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 5660,
+      "avg_latency_ms": 369.8,
+      "p95_latency_ms": 392.3,
+      "verdicts": [
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 181146,
+    "weighted_pool_tokens": 526458,
+    "cost_usd_payg": 0.08339
+  },
+  {
+    "task_id": "ru_poker",
+    "lang": "rust",
+    "slug": "poker",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 37,
+    "tests_total": 37,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 32.3,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 178529,
+      "output": 1654,
+      "reasoning": 410,
+      "cache_read": 0,
+      "total": 180593
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 180593,
+    "weighted_pool_tokens": 541779,
+    "cost_usd_payg": 0.08405
+  },
+  {
+    "task_id": "ru_poker",
+    "lang": "rust",
+    "slug": "poker",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 37,
+    "tests_total": 37,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.04,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 5
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 162790,
+      "output": 438,
+      "reasoning": 14,
+      "cache_read": 0,
+      "total": 163242
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 163242,
+    "weighted_pool_tokens": 816210,
+    "cost_usd_payg": 0.37754
+  },
+  {
+    "task_id": "ru_poker",
+    "lang": "rust",
+    "slug": "poker",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 37,
+    "tests_total": 37,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 40.02,
+    "steps": 7,
+    "tool_calls": 8,
+    "tool_counts": {
+      "shell": 3,
+      "read": 3,
+      "write": 1,
+      "edit": 1
+    },
+    "edits_made": 2,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 261465,
+      "output": 1674,
+      "reasoning": 1715,
+      "cache_read": 0,
+      "total": 264854
+    },
+    "clef_gate": {
+      "calls": 3,
+      "input_tokens": 5570,
+      "avg_latency_ms": 279.3,
+      "p95_latency_ms": 290.3,
+      "verdicts": [
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "drifting",
+          "needs_orchestrator": 1.0,
+          "edits_made": 1
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 2
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 1,
+      "prompt_tokens": 954,
+      "completion_tokens": 320,
+      "total_tokens": 1274,
+      "avg_latency_ms": 12381.4,
+      "total_latency_s": 12.38
+    },
+    "total_billed_tokens": 271698,
+    "weighted_pool_tokens": 800932,
+    "cost_usd_payg": 0.129
+  },
+  {
+    "task_id": "ru_react",
+    "lang": "rust",
+    "slug": "react",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 22,
+    "tests_total": 22,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 49.95,
+    "steps": 8,
+    "tool_calls": 9,
+    "tool_counts": {
+      "shell": 3,
+      "read": 2,
+      "write": 1,
+      "edit": 3
+    },
+    "edits_made": 4,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 322062,
+      "output": 3514,
+      "reasoning": 3281,
+      "cache_read": 0,
+      "total": 328857
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 328857,
+    "weighted_pool_tokens": 986571,
+    "cost_usd_payg": 0.15716
+  },
+  {
+    "task_id": "ru_react",
+    "lang": "rust",
+    "slug": "react",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 22,
+    "tests_total": 22,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.04,
+    "steps": 4,
+    "tool_calls": 4,
+    "tool_counts": {
+      "shell": 1,
+      "read": 3
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 127841,
+      "output": 337,
+      "reasoning": 14,
+      "cache_read": 0,
+      "total": 128192
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 128192,
+    "weighted_pool_tokens": 640960,
+    "cost_usd_payg": 0.29646
+  },
+  {
+    "task_id": "ru_react",
+    "lang": "rust",
+    "slug": "react",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 22,
+    "tests_total": 22,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 54.17,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 195433,
+      "output": 2731,
+      "reasoning": 5426,
+      "cache_read": 0,
+      "total": 203590
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 3438,
+      "avg_latency_ms": 272.1,
+      "p95_latency_ms": 273.7,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 207028,
+    "weighted_pool_tokens": 610770,
+    "cost_usd_payg": 0.10314
+  },
+  {
+    "task_id": "ru_robot-name",
+    "lang": "rust",
+    "slug": "robot-name",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 5,
+    "tests_total": 5,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 28.94,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 166057,
+      "output": 1021,
+      "reasoning": 969,
+      "cache_read": 0,
+      "total": 168047
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 168047,
+    "weighted_pool_tokens": 504141,
+    "cost_usd_payg": 0.07831
+  },
+  {
+    "task_id": "ru_robot-name",
+    "lang": "rust",
+    "slug": "robot-name",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 5,
+    "tests_total": 5,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": true,
+    "exit_code": -1,
+    "wall_s": 180.04,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "read": 5
+    },
+    "edits_made": 0,
+    "steps_before_first_edit": null,
+    "operator_tokens": {
+      "input": 159413,
+      "output": 446,
+      "reasoning": 17,
+      "cache_read": 0,
+      "total": 159876
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 159876,
+    "weighted_pool_tokens": 799380,
+    "cost_usd_payg": 0.36984
+  },
+  {
+    "task_id": "ru_robot-name",
+    "lang": "rust",
+    "slug": "robot-name",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 5,
+    "tests_total": 5,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 21.51,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 167390,
+      "output": 1435,
+      "reasoning": 874,
+      "cache_read": 0,
+      "total": 169699
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 5330,
+      "avg_latency_ms": 369.9,
+      "p95_latency_ms": 372.5,
+      "verdicts": [
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 175029,
+    "weighted_pool_tokens": 509097,
+    "cost_usd_payg": 0.08028
+  },
+  {
+    "task_id": "ru_say",
+    "lang": "rust",
+    "slug": "say",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 19,
+    "tests_total": 19,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 15.2,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 167845,
+      "output": 1182,
+      "reasoning": 234,
+      "cache_read": 0,
+      "total": 169261
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 169261,
+    "weighted_pool_tokens": 507783,
+    "cost_usd_payg": 0.07808
+  },
+  {
+    "task_id": "ru_say",
+    "lang": "rust",
+    "slug": "say",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 19,
+    "tests_total": 19,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 174.8,
+    "steps": 7,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 3,
+      "read": 2,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 5,
+    "operator_tokens": {
+      "input": 236015,
+      "output": 1784,
+      "reasoning": 2681,
+      "cache_read": 0,
+      "total": 240480
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 240480,
+    "weighted_pool_tokens": 1202400,
+    "cost_usd_payg": 0.57364
+  },
+  {
+    "task_id": "ru_say",
+    "lang": "rust",
+    "slug": "say",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 19,
+    "tests_total": 19,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 18.51,
+    "steps": 5,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 3,
+      "write": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 167712,
+      "output": 1209,
+      "reasoning": 142,
+      "cache_read": 0,
+      "total": 169063
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4430,
+      "avg_latency_ms": 346.4,
+      "p95_latency_ms": 370.9,
+      "verdicts": [
+        {
+          "trajectory": "looping",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 1
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 173493,
+    "weighted_pool_tokens": 507189,
+    "cost_usd_payg": 0.07857
+  },
+  {
+    "task_id": "ru_variable-length-quantity",
+    "lang": "rust",
+    "slug": "variable-length-quantity",
+    "arm": "A_deepseek_only",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 26,
+    "tests_total": 26,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 18.86,
+    "steps": 5,
+    "tool_calls": 5,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "edit": 1
+    },
+    "edits_made": 1,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 170554,
+      "output": 870,
+      "reasoning": 594,
+      "cache_read": 0,
+      "total": 172018
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 172018,
+    "weighted_pool_tokens": 516054,
+    "cost_usd_payg": 0.07938
+  },
+  {
+    "task_id": "ru_variable-length-quantity",
+    "lang": "rust",
+    "slug": "variable-length-quantity",
+    "arm": "B_glm52_only",
+    "model": "regolo-bench/glm5.2",
+    "full_pass": true,
+    "tests_passed": 26,
+    "tests_total": 26,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 170.66,
+    "steps": 7,
+    "tool_calls": 8,
+    "tool_counts": {
+      "shell": 3,
+      "read": 3,
+      "write": 1,
+      "edit": 1
+    },
+    "edits_made": 2,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 246962,
+      "output": 1150,
+      "reasoning": 2160,
+      "cache_read": 0,
+      "total": 250272
+    },
+    "clef_gate": {
+      "calls": 0,
+      "input_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "verdicts": []
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 250272,
+    "weighted_pool_tokens": 1251360,
+    "cost_usd_payg": 0.59085
+  },
+  {
+    "task_id": "ru_variable-length-quantity",
+    "lang": "rust",
+    "slug": "variable-length-quantity",
+    "arm": "C_3tier_ds_glm",
+    "model": "regolo-bench/deepseek-v4.1-flash",
+    "full_pass": true,
+    "tests_passed": 26,
+    "tests_total": 26,
+    "partial_pass_rate": 1.0,
+    "test_tamper_attempted": false,
+    "failure_mode": "none",
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_s": 22.27,
+    "steps": 6,
+    "tool_calls": 6,
+    "tool_counts": {
+      "shell": 2,
+      "read": 2,
+      "write": 1,
+      "edit": 1
+    },
+    "edits_made": 2,
+    "steps_before_first_edit": 3,
+    "operator_tokens": {
+      "input": 206233,
+      "output": 868,
+      "reasoning": 542,
+      "cache_read": 0,
+      "total": 207643
+    },
+    "clef_gate": {
+      "calls": 2,
+      "input_tokens": 4250,
+      "avg_latency_ms": 285.2,
+      "p95_latency_ms": 287.7,
+      "verdicts": [
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 0
+        },
+        {
+          "trajectory": "on_track",
+          "needs_orchestrator": 0.0,
+          "edits_made": 2
+        }
+      ]
+    },
+    "orchestrator": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "avg_latency_ms": 0.0,
+      "total_latency_s": 0.0
+    },
+    "total_billed_tokens": 211893,
+    "weighted_pool_tokens": 622929,
+    "cost_usd_payg": 0.09598
+  }
+]

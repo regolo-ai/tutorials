@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SiteGate · E-Commerce Sitemap + Google Shopping Feed + Clef-Flash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-group">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <div class="brand-title">SiteGate <span class="brand-sub">by Regolo</span></div>
+        <div class="brand-caption">Part 2: Sitemap ChromaDB + Google Shopping XML Feed + Clef-Flash Guardrails</div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="control-inline">
+        <label for="chatModelSelect">Chat LLM</label>
+        <select id="chatModelSelect"></select>
+      </div>
+      <a href="/store/google-shopping.xml" target="_blank" rel="noopener" class="ghost-link">Inspect Feed XML</a>
+      <a href="/embed-demo" target="_blank" rel="noopener" class="ghost-link">Open 1-tag embed page</a>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- LEFT: Synced E-Commerce Store + Google Shopping Feed + Chatbot Widget -->
+    <section class="pane pane-site" aria-label="Store preview and chat widget">
+      <div class="browser-chrome">
+        <form id="sitemapForm" class="feed-sync-form">
+          <div class="browser-url-row">
+            <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="browser-address">
+              <span class="lock-tag">SITEMAP</span>
+              <input id="sitemapUrlInput" type="text" value="" placeholder="https://store.com/sitemap.xml (policies &amp; guides)">
+            </div>
+          </div>
+          <div class="browser-url-row feed-url-row">
+            <div class="browser-address">
+              <span class="lock-tag feed-tag">GMC XML</span>
+              <input id="feedUrlInput" type="text" value="" placeholder="https://store.com/google-shopping.xml (.xml or .xml.gz)">
+            </div>
+            <button id="syncSitemapBtn" type="submit" class="btn-primary btn-sm">Sync store</button>
+          </div>
+        </form>
+        <div class="sitemap-bar">
+          <span id="kbSummaryText" class="kb-summary">Loading sitemap + Google Shopping feed…</span>
+          <div class="sitemap-actions">
+            <button id="resetDemoBtn" type="button" class="btn-secondary btn-sm hidden">Restore Alpine &amp; Co. store</button>
+            <button id="toggleCaseStudyBtn" type="button" class="btn-outline-emerald btn-sm">
+              + Publish Winter Drop &amp; sync feed
+            </button>
+          </div>
+        </div>
+        <div id="syncFeedback" class="sync-feedback hidden"></div>
+      </div>
+
+      <div class="site-and-chat">
+        <!-- Store Policies + Live Google Shopping Feed Sample Preview -->
+        <div class="agency-preview">
+          <div id="agencyBadge" class="agency-badge">Alpine &amp; Co. · Milan · Innsbruck · Chamonix</div>
+          <div class="agency-hero">
+            <h1 id="agencyHeadline">Technical mountain shells, down insulation &amp; footwear — synced from sitemap.xml + Google Shopping XML.</h1>
+            <p id="agencyDesc">1,200 live SKU variants in SQLite ($0 embed cost) + store policies in ChromaDB. Free EU shipping from EUR 120; final_sale clearance items allow 14-day size swaps for EUR 12.</p>
+          </div>
+
+          <div class="agency-section-title">Sitemap policies in ChromaDB (<span id="indexedCountLabel">0</span>)</div>
+          <div id="agencyPagesGrid" class="agency-pages-grid"></div>
+
+          <div class="agency-section-title feed-section-title">Google Shopping XML feed in SQLite (<span id="feedCountLabel">1,200 SKUs</span>)</div>
+          <div id="feedSamplesGrid" class="feed-samples-grid"></div>
+        </div>
+
+        <!-- Embedded Chat Widget ("regolino v2" bridge from Part 1) -->
+        <div class="widget-shell">
+          <div class="widget-header">
+            <div class="widget-header-left">
+              <span class="widget-avatar">R</span>
+              <div>
+                <div class="widget-name">regolino <span class="widget-v2">v2 · Clef-Flash + GMC Feed</span></div>
+                <div id="widgetSub" class="widget-sub">Protected by Clef-Flash gate + Google Shopping SQL + output guardrails</div>
+              </div>
+            </div>
+            <div class="mode-switch" role="group" aria-label="Pipeline mode">
+              <button id="modePart2Btn" type="button" class="mode-btn active" data-mode="part2_clef_gate">Part 2: Protected</button>
+              <button id="modePart1Btn" type="button" class="mode-btn" data-mode="part1_raw_rag">Part 1: Raw RAG</button>
+            </div>
+          </div>
+
+          <div class="preset-strip">
+            <div class="preset-strip-top">
+              <span>Test a shopper scenario:</span>
+              <label class="eager-toggle" title="Uses an overly accommodating sales prompt so you can watch Clef-Flash's Output Guardrail intercept unauthorized promo codes and final-sale promises live.">
+                <input id="eagerDraftToggle" type="checkbox">
+                <span>Force accommodating draft (test Guardrail)</span>
+              </label>
+            </div>
+            <div id="presetChips" class="preset-chips"></div>
+          </div>
+
+          <div id="chatLog" class="chat-log">
+            <div class="msg msg-bot">
+              <div class="msg-bubble"><div class="fmt-body"><p>Hi! Ask about live stock, sizes, prices, or returns — or paste your own <code>sitemap.xml</code> and <code>google-shopping.xml</code> feed above to sync any store.</p></div></div>
+            </div>
+          </div>
+
+          <form id="chatForm" class="chat-composer">
+            <div class="composer-box">
+              <textarea
+                id="chatInput"
+                class="chat-textarea"
+                rows="4"
+                placeholder="Ask for in-stock sizes under a budget, request a final-sale size swap, test a 25% discount trap, or try prompt injection…"
+                required
+              ></textarea>
+              <div class="composer-footer">
+                <span class="composer-hint">Enter to send · Shift+Enter for new line</span>
+                <button id="sendBtn" type="submit" class="btn-send">Send message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT: Regolo Account Card + Clef-Flash Decision & Guardrail Inspector -->
+    <div class="right-column">
+      <div class="right-top-grid">
+        <!-- Session Telemetry Card -->
+        <section class="telemetry-card" aria-label="Session telemetry">
+          <div class="telemetry-head">Session telemetry</div>
+          <div class="metrics-grid">
+            <div class="metric-cell">
+              <span class="metric-label">Messages</span>
+              <strong id="mTotal">0</strong>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">LLM calls skipped</span>
+              <strong id="mSkipped">0 (0%)</strong>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Guardrail catches</span>
+              <strong id="mCatches">0</strong>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Median gate</span>
+              <strong id="mGateMs">—</strong>
+            </div>
+            <div class="metric-cell metric-wide">
+              <span class="metric-label">Total session inference cost</span>
+              <strong id="mCost">$0.0000</strong>
+            </div>
+          </div>
+          <div class="pipeline-mini">
+            <div><code>1</code> Clef-Flash gate · <code>/v1/systemone</code></div>
+            <div><code>2</code> GMC XML SQLite + Sitemap ChromaDB</div>
+            <div><code>3</code> Clef-Flash output guardrail (&lt; 50%)</div>
+          </div>
+        </section>
+
+        <!-- Regolo API key & 30-day Free Trial Card -->
+        <section class="account" id="account" aria-label="Regolo API key and registration">
+          <div class="promo" id="promo" hidden>
+            <h2 class="promo-title">Try Regolo free for 30 days</h2>
+            <p>New accounts get 30 days free. Sign up, copy your API key from the dashboard and paste it below: the console starts calling Clef-Flash right away.</p>
+            <a class="account-cta" href="https://regolo.ai/pricing" target="_blank" rel="noopener">Start your free trial</a>
+            <a class="signup" href="https://regolo.ai/signup" target="_blank" rel="noopener">Create your account and API keys</a>
+          </div>
+          <form id="key-form" class="key-form">
+            <h2 class="side-title" id="key-title">Regolo API key</h2>
+            <p class="key-state" id="key-state">Checking Regolo API status…</p>
+            <div id="key-fields" hidden>
+              <label for="key-input">Paste your key</label>
+              <input id="key-input" name="key" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…" required minlength="6">
+              <button class="account-save" type="submit" id="key-save">Check and save key</button>
+              <div id="key-edit-actions" class="key-edit-actions" hidden>
+                <button type="button" class="account-link muted-link" id="key-cancel">Cancel</button>
+                <button type="button" class="account-link danger-link" id="key-clear">Remove saved key</button>
+              </div>
+            </div>
+            <button type="button" id="key-replace" class="account-link" hidden>Replace the key</button>
+            <p class="account-error" id="key-error" hidden></p>
+            <p class="fine">The key is checked with Regolo, then stored only in <code>.env</code> on this computer. The console never shows it again.</p>
+          </form>
+        </section>
+      </div>
+
+      <section class="pane pane-inspector" aria-label="Clef-Flash decision inspector">
+        <nav class="inspector-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-tab="trace">Live trace</button>
+          <button type="button" class="tab-btn" data-tab="compare">Part 1 vs Part 2</button>
+          <button type="button" class="tab-btn" data-tab="policy">YAML policy</button>
+          <button type="button" class="tab-btn" data-tab="embed">Embed &amp; Auto-sync</button>
+        </nav>
+
+        <!-- TAB 1: Live Trace -->
+        <div id="tab-trace" class="tab-panel active">
+          <div id="traceEmpty" class="empty-state">
+            <h3>Send a shopper message to inspect all three stages</h3>
+            <p>Watch Clef-Flash score intent and product category in one forward pass, inspect matched Google Shopping XML SKUs alongside ChromaDB policy chunks, and verify the draft against store rules before delivery.</p>
+          </div>
+          <div id="traceContent" class="trace-stack hidden"></div>
+        </div>
+
+        <!-- TAB 2: Batch Compare Part 1 vs Part 2 -->
+        <div id="tab-compare" class="tab-panel hidden">
+          <div class="panel-header-row">
+            <div>
+              <h3>Compare Part 1 (Sitemap RAG only) vs Part 2 (Clef-Flash + GMC Feed + Guardrail)</h3>
+              <p>Runs all 5 retail shopper scenarios live against both pipelines on the synced store.</p>
+            </div>
+            <button id="runBatchBtn" type="button" class="btn-primary">Run all 5 scenarios</button>
+          </div>
+          <div id="batchResults" class="batch-results"></div>
+        </div>
+
+        <!-- TAB 3: YAML Policy Editor -->
+        <div id="tab-policy" class="tab-panel hidden">
+          <div class="panel-header-row">
+            <div>
+              <h3><code>policies/retail-store.yaml</code></h3>
+              <p>Edit shopper intents, feed categories, routing thresholds, or yes/no output checks without touching Python code.</p>
+            </div>
+            <button id="savePolicyBtn" type="button" class="btn-primary">Validate &amp; save policy</button>
+          </div>
+          <div id="policyFeedback" class="drawer-feedback"></div>
+          <textarea id="policyEditor" class="policy-editor" spellcheck="false"></textarea>
+        </div>
+
+        <!-- TAB 4: Storefront Embed & Auto-Sync Configurator -->
+        <div id="tab-embed" class="tab-panel hidden">
+          <div class="panel-header-row">
+            <div>
+              <h3>Configure widget, background feed sync &amp; storefront embed</h3>
+              <p>Customize appearance, schedule automatic XML refreshes, and copy the snippet for Shopify, WooCommerce, or GTM.</p>
+            </div>
+            <a href="/embed-demo" target="_blank" rel="noopener" class="btn-outline-emerald btn-sm" id="openStorefrontBtn">Open storefront preview ↗</a>
+          </div>
+
+          <form id="embedForm" class="embed-grid">
+            <div class="embed-field">
+              <label for="embedApiUrl">Public SiteGate URL</label>
+              <input id="embedApiUrl" type="text" value="http://127.0.0.1:8088" required>
+            </div>
+            <div class="embed-field">
+              <label for="embedTitle">Widget title</label>
+              <input id="embedTitle" type="text" value="Alpine Assistant" required>
+            </div>
+            <div class="embed-field">
+              <label for="embedAccent">Brand accent (hex)</label>
+              <input id="embedAccent" type="text" value="#05df72" pattern="^#[0-9a-fA-F]{6}$" required>
+            </div>
+            <div class="embed-field">
+              <label for="embedPosition">Corner position</label>
+              <select id="embedPosition">
+                <option value="right">Bottom right</option>
+                <option value="left">Bottom left</option>
+              </select>
+            </div>
+            <div class="embed-field">
+              <label for="embedFeedMin">GMC XML sync (minutes, $0)</label>
+              <input id="embedFeedMin" type="number" min="0" max="1440" value="60" required>
+            </div>
+            <div class="embed-field">
+              <label for="embedSitemapHr">Sitemap sync (hours, hash-skip)</label>
+              <input id="embedSitemapHr" type="number" min="0" max="168" value="24" required>
+            </div>
+            <div class="embed-field">
+              <label for="embedChatModel">Storefront default LLM</label>
+              <select id="embedChatModel"></select>
+            </div>
+            <div class="embed-field">
+              <label for="embedOrigins">Allowed CORS origins</label>
+              <input id="embedOrigins" type="text" value="*" placeholder="https://mystore.eu or *" required>
+            </div>
+            <div class="embed-field embed-wide">
+              <label for="embedGreeting">Welcome message</label>
+              <input id="embedGreeting" type="text" value="" required>
+            </div>
+            <div class="embed-actions embed-wide">
+              <span id="embedSyncStamp" class="stage-meta">Auto-sync active</span>
+              <button id="saveEmbedBtn" type="submit" class="btn-primary">Save widget &amp; sync settings</button>
+            </div>
+          </form>
+          <div id="embedFeedback" class="drawer-feedback"></div>
+
+          <div class="snippet-box">
+            <div class="snippet-bar">
+              <div class="snippet-platforms" id="snippetPlatforms">
+                <button type="button" class="plat-btn active" data-plat="shopify">Shopify (theme.liquid)</button>
+                <button type="button" class="plat-btn" data-plat="woocommerce">WooCommerce (PHP)</button>
+                <button type="button" class="plat-btn" data-plat="gtm">Google Tag Manager</button>
+              </div>
+              <button type="button" id="copySnippetBtn" class="btn-secondary btn-sm">Copy snippet</button>
+            </div>
+            <pre id="embedSnippetCode" class="snippet-pre"></pre>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+logs/
+data/chroma_db/
+data/published_state.json
+data/kb_meta.json
+.pytest_cache/
+.DS_Store

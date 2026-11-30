@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "regolo/qwen3.8-27b",
+  "providers": {
+    "regolo": {
+      "name": "Regolo",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://api.regolo.ai/v1",
+        "apiKey": "{env:REGOLO_API_KEY}"
+      },
+      "models": {
+        "qwen3.8-27b": {
+          "name": "Qwen3.8-27B",
+          "modelID": "qwen3.8-27b",
+          "limit": { "context": 131072, "output": 16384 }
+        },
+        "deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash",
+          "modelID": "deepseek-v4.1-flash",
+          "limit": { "context": 131072, "output": 16384 }
+        },
+        "glm5.2": {
+          "name": "GLM-5.2",
+          "modelID": "glm5.2",
+          "limit": { "context": 131072, "output": 16384 }
+        }
+      }
+    }
+  }
+}
